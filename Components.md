@@ -1,0 +1,1 @@
+Sign in or Sign up page (home): Sign in component (States: username, password), Sign up component (States: username, password, other sign up info). Calendar (Props: events). Filter. Post event. Single event page (Props: event title, group name, date, time, place, additional description)
